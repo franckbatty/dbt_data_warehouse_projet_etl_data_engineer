@@ -84,6 +84,37 @@ fluent_datasources:
   postgres_etl_dw:
     type: postgres
     id: 0342943b-c438-44e9-8601-648a3a14380d
+    assets:
+      dim_customers_asset:
+        type: table
+        id: c3671244-21b6-42bf-8fea-b1b5f612fa9b
+        batch_metadata: {}
+        batch_definitions:
+          dim_customers_whole_table:
+            id: fb6df12d-20a5-4ce1-a829-942df428f752
+            partitioner:
+        table_name: dim_customers
+        schema_name: analytics_my_dbt_project
+      dim_date_asset:
+        type: table
+        id: 5112fdb3-559b-44d5-8f10-16603e9cf300
+        batch_metadata: {}
+        batch_definitions:
+          dim_date_whole_table:
+            id: 2e22c6ee-f0c2-4caf-aad9-d47b236f8a91
+            partitioner:
+        table_name: dim_date
+        schema_name: analytics_my_dbt_project
+      fact_orders_asset:
+        type: table
+        id: d9239d39-e5d8-488e-af83-08dd465e0978
+        batch_metadata: {}
+        batch_definitions:
+          fact_orders_whole_table:
+            id: 1c6af4b7-7eca-4898-917c-1b518575d28f
+            partitioner:
+        table_name: fact_orders
+        schema_name: analytics_my_dbt_project
     connection_string: ${POSTGRES_CONNECTION_STRING}
 analytics_enabled:
 data_context_id: 0078a600-c2bb-4cc6-a7cb-784535397e1b

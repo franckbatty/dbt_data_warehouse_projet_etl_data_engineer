@@ -1,20 +1,36 @@
 
 import great_expectations as gx
 
-# Charger le contexte Great Expectations
+# 1. Charger le contexte GX
 context = gx.get_context()
 
-# Nom du Data Source
-datasource_name = "postgres_etl_dw"
+# 2. Récupérer le Data Source PostgreSQL existant
+data_source = context.data_sources.get("postgres_etl_dw")
 
-# Récupérer la chaîne de connexion depuis config_variables.yml
-connection_string = "${POSTGRES_CONNECTION_STRING}"
+# 3. Définir les tables dbt à contrôler
+tables = {
+    "dim_customers_asset": "dim_customers",
+    "dim_date_asset": "dim_date",
+    "fact_orders_asset": "fact_orders"
+}
 
-# Créer le Data Source PostgreSQL
-data_source = context.data_sources.add_postgres(
-    name=datasource_name,
-    connection_string=connection_string
-)
+# 4. Créer les Data Assets
+existing_assets = data_source.get_asset_names()
 
-print("Data Source PostgreSQL créé avec succès !")
-print(context.data_sources.get(datasource_name))
+for asset_name, table_name in tables.items():
+
+    if asset_name in existing_assets:
+        asset = data_source.get_asset(asset_name)
+        print(f"Data Asset déjà existant : {asset_name}")
+
+    else:
+        asset = data_source.add_table_asset(
+            name=asset_name,
+            table_name=table_name,
+            schema_name="analytics_my_dbt_project"
+        )
+        print(f"Data Asset créé : {asset_name}")
+
+print("\nData Assets enregistrés :")
+for asset_name in data_source.get_asset_names():
+    print("-", asset_name)
