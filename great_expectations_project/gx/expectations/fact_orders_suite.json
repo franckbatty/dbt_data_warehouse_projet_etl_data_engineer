@@ -1,0 +1,104 @@
+{
+  "expectations": [
+    {
+      "id": "c5d1c7f5-cf45-417a-93dc-0b5a28a8e02f",
+      "kwargs": {
+        "column": "order_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "33b76cd5-732e-48d5-81df-715a0a039e46",
+      "kwargs": {
+        "column": "order_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    },
+    {
+      "id": "aeed7ccc-6d2e-4da3-82db-8f9960cff415",
+      "kwargs": {
+        "column": "customer_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "6354d25e-5e17-4e36-b926-2976cb7fb576",
+      "kwargs": {
+        "column": "date_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "4a51101b-7998-4a22-b8d8-cda1629a494b",
+      "kwargs": {
+        "column": "identifiant_commande"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "65ecc8ba-7589-4fc0-8771-6b18d5aa2ce2",
+      "kwargs": {
+        "column": "identifiant_commande"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    },
+    {
+      "id": "09e51868-7870-4694-89d8-79baceb831f5",
+      "kwargs": {
+        "column": "quantite",
+        "min_value": 0.0,
+        "strict_min": true
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "bd1c5d0f-6cd3-49d0-b058-6dd76c8bf962",
+      "kwargs": {
+        "column": "prix_unitaire",
+        "min_value": 0.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "ad04c384-a037-47fa-b12c-80d8ea498fe2",
+      "kwargs": {
+        "column": "montant_commande"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "b792ce5e-d2ce-424d-8e1d-4c9900165e5d",
+      "kwargs": {
+        "column": "montant_commande",
+        "min_value": 0.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    }
+  ],
+  "id": "961388ae-b691-48e8-a57c-73bf397e94e0",
+  "meta": {
+    "great_expectations_version": "1.25.0"
+  },
+  "name": "fact_orders_suite",
+  "notes": null
+}

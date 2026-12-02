@@ -1,0 +1,46 @@
+{
+  "expectations": [
+    {
+      "id": "51f9742f-fa46-4d92-a7ca-9e3e42d5719d",
+      "kwargs": {
+        "column": "customer_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "256b976f-2617-4798-9e86-3766024f12c9",
+      "kwargs": {
+        "column": "customer_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    },
+    {
+      "id": "8e4472f6-f00e-4b7a-8d2f-bd7fd9fb363f",
+      "kwargs": {
+        "column": "identifiant_client"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "11d92488-73e8-47c8-b715-e881868b3925",
+      "kwargs": {
+        "column": "identifiant_client"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    }
+  ],
+  "id": "5bc5bf8f-3979-413c-8faa-2f76de64e769",
+  "meta": {
+    "great_expectations_version": "1.25.0"
+  },
+  "name": "dim_customers_suite",
+  "notes": null
+}
