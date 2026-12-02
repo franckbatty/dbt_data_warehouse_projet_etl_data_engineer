@@ -1,0 +1,20 @@
+{
+  "actions": [],
+  "id": "bd716c27-1b55-4e4a-bb10-7daa56c85def",
+  "name": "data_warehouse_checkpoint",
+  "result_format": "SUMMARY",
+  "validation_definitions": [
+    {
+      "id": "f8a85856-6cac-4ce8-96f2-ba1d5ddf84fb",
+      "name": "fact_orders_validation"
+    },
+    {
+      "id": "1bed7ad0-fff5-4c95-8952-cd60f74b6dd7",
+      "name": "dim_customers_validation"
+    },
+    {
+      "id": "b51a32c2-4251-48a2-97dd-ae6008747916",
+      "name": "dim_date_validation"
+    }
+  ]
+}

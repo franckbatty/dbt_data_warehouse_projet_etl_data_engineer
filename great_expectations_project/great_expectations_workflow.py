@@ -130,4 +130,69 @@ print("Règles réussies :", total_reussies)
 print("Règles échouées :", total_echecs)
 print("Taux de réussite :", f"{taux_global:.1f} %")
 
+
+# ═══════════════════════════════════════════════════════════════
+# 6. CRÉER ET ENREGISTRER UN CHECKPOINT
+# ═══════════════════════════════════════════════════════════════
+
+# Créer un Checkpoint regroupant les trois validations
+checkpoint = gx.Checkpoint(
+    name="data_warehouse_checkpoint",
+    validation_definitions=[
+        fact_orders_validation,
+        dim_customers_validation,
+        dim_date_validation
+    ],
+    result_format="SUMMARY"
+)
+
+# Enregistrer le Checkpoint dans le contexte GE
+context.checkpoints.add_or_update(checkpoint)
+
+print("\n===== CHECKPOINT =====")
+print("Checkpoint enregistré avec succès :", checkpoint.name)
+print("Nombre de validations :", len(checkpoint.validation_definitions))
+
+
+# ═══════════════════════════════════════════════════════════════
+# 7. EXÉCUTER LE CHECKPOINT
+# ═══════════════════════════════════════════════════════════════
+
+# Exécuter toutes les validations regroupées dans le Checkpoint
+checkpoint_result = checkpoint.run()
+
+# Afficher le résultat global
+print("\n===== EXÉCUTION DU CHECKPOINT =====")
+
+print(
+    "Statut global :",
+    "SUCCÈS" if checkpoint_result.success else "ÉCHEC"
+)
+
+
+# ═══════════════════════════════════════════════════════════════
+# 8. GÉNÉRER ET OUVRIR LES DATA DOCS
+# ═══════════════════════════════════════════════════════════════
+
+# Générer les rapports HTML Data Docs
+context.build_data_docs()
+
+print("\n===== DATA DOCS =====")
+print("Rapports HTML générés avec succès.")
+
+# Récupérer les adresses des sites Data Docs
+docs_urls = context.get_docs_sites_urls()
+
+# Afficher les sites Data Docs disponibles
+for site in docs_urls:
+    print("Site :", site)
+
+# Ouvrir les Data Docs dans le navigateur
+context.open_data_docs()
+
+
+# ═══════════════════════════════════════════════════════════════
+# FIN DU WORKFLOW
+# ═══════════════════════════════════════════════════════════════
+
 print("\n===== FIN DU WORKFLOW GREAT EXPECTATIONS =====")
