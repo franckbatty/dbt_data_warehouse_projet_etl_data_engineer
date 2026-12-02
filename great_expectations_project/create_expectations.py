@@ -214,3 +214,70 @@ context.suites.add_or_update(dim_date_suite)
 # 31. Afficher le résultat de l'enregistrement
 print("Suite dim_date_suite enregistrée avec succès.")
 print(f"Nombre de règles : {len(dim_date_suite.expectations)}")
+
+
+# ============================================================
+# CONFIGURATION DES 3 VALIDATION DEFINITIONS
+# ============================================================
+
+# 32. Récupérer la source de données PostgreSQL
+data_source = context.data_sources.get("postgres_etl_dw")
+
+
+# 33. Récupérer les Batch Definitions
+fact_orders_batch = (
+    data_source.get_asset("fact_orders_asset")
+    .get_batch_definition("fact_orders_whole_table")
+)
+
+dim_customers_batch = (
+    data_source.get_asset("dim_customers_asset")
+    .get_batch_definition("dim_customers_whole_table")
+)
+
+dim_date_batch = (
+    data_source.get_asset("dim_date_asset")
+    .get_batch_definition("dim_date_whole_table")
+)
+
+
+# 34. Récupérer les Expectation Suites
+fact_orders_suite = context.suites.get("fact_orders_suite")
+dim_customers_suite = context.suites.get("dim_customers_suite")
+dim_date_suite = context.suites.get("dim_date_suite")
+
+
+# 35. Créer la Validation Definition de fact_orders
+fact_orders_validation = gx.ValidationDefinition(
+    name="fact_orders_validation",
+    data=fact_orders_batch,
+    suite=fact_orders_suite
+)
+
+# 36. Créer la Validation Definition de dim_customers
+dim_customers_validation = gx.ValidationDefinition(
+    name="dim_customers_validation",
+    data=dim_customers_batch,
+    suite=dim_customers_suite
+)
+
+# 37. Créer la Validation Definition de dim_date
+dim_date_validation = gx.ValidationDefinition(
+    name="dim_date_validation",
+    data=dim_date_batch,
+    suite=dim_date_suite
+)
+
+
+# 38. Enregistrer les trois Validation Definitions
+context.validation_definitions.add_or_update(fact_orders_validation)
+context.validation_definitions.add_or_update(dim_customers_validation)
+context.validation_definitions.add_or_update(dim_date_validation)
+
+
+# 39. Afficher le résultat
+print("\nValidation Definitions enregistrées avec succès.")
+print(
+    "Nombre de définitions :",
+    len(context.validation_definitions.all())
+)

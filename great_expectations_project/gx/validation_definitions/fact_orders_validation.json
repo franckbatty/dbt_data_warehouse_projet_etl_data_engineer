@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "d9239d39-e5d8-488e-af83-08dd465e0978",
+      "name": "fact_orders_asset"
+    },
+    "batch_definition": {
+      "id": "1c6af4b7-7eca-4898-917c-1b518575d28f",
+      "name": "fact_orders_whole_table"
+    },
+    "datasource": {
+      "id": "0342943b-c438-44e9-8601-648a3a14380d",
+      "name": "postgres_etl_dw"
+    }
+  },
+  "id": "f8a85856-6cac-4ce8-96f2-ba1d5ddf84fb",
+  "name": "fact_orders_validation",
+  "suite": {
+    "id": "961388ae-b691-48e8-a57c-73bf397e94e0",
+    "name": "fact_orders_suite"
+  }
+}

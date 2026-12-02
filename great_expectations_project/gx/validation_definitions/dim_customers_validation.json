@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "c3671244-21b6-42bf-8fea-b1b5f612fa9b",
+      "name": "dim_customers_asset"
+    },
+    "batch_definition": {
+      "id": "fb6df12d-20a5-4ce1-a829-942df428f752",
+      "name": "dim_customers_whole_table"
+    },
+    "datasource": {
+      "id": "0342943b-c438-44e9-8601-648a3a14380d",
+      "name": "postgres_etl_dw"
+    }
+  },
+  "id": "1bed7ad0-fff5-4c95-8952-cd60f74b6dd7",
+  "name": "dim_customers_validation",
+  "suite": {
+    "id": "5bc5bf8f-3979-413c-8faa-2f76de64e769",
+    "name": "dim_customers_suite"
+  }
+}
