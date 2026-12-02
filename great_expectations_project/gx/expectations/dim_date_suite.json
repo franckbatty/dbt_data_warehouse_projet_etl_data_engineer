@@ -1,0 +1,79 @@
+{
+  "expectations": [
+    {
+      "id": "8e5450c3-6ed3-4e4f-8c30-ff359d43a10b",
+      "kwargs": {
+        "column": "date_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "b755858b-cbf7-46e5-97b8-ac870c291742",
+      "kwargs": {
+        "column": "date_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    },
+    {
+      "id": "48b52e4a-12f8-408f-84c5-4d099c9e3a67",
+      "kwargs": {
+        "column": "date_day"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "ea009526-e553-4552-a37e-3b8fffa0642a",
+      "kwargs": {
+        "column": "date_day"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    },
+    {
+      "id": "9d8f36f0-1584-4cdb-ae0a-229afaceec4d",
+      "kwargs": {
+        "column": "day_of_week",
+        "max_value": 7.0,
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "06fed9ae-d061-4644-8b01-975461619c68",
+      "kwargs": {
+        "column": "month_of_year",
+        "max_value": 12.0,
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "dea1add3-82a7-424e-91ad-e553eb7709d7",
+      "kwargs": {
+        "column": "quarter_of_year",
+        "max_value": 4.0,
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    }
+  ],
+  "id": "655b8414-35fa-4380-8524-d59fdcd45eb2",
+  "meta": {
+    "great_expectations_version": "1.25.0"
+  },
+  "name": "dim_date_suite",
+  "notes": null
+}
