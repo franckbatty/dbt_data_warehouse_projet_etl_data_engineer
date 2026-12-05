@@ -1,7 +1,7 @@
 {
   "expectations": [
     {
-      "id": "8b39ec4b-22da-46b3-83c7-10117fb35938",
+      "id": "ad0ae6de-c043-449f-891e-2f34073a5b75",
       "kwargs": {
         "column": "customer_key"
       },
@@ -10,7 +10,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "fec8d61b-7ccf-4209-a6b2-df9181436de9",
+      "id": "8f0b6cf3-e326-4546-96b5-f8f9c5248665",
       "kwargs": {
         "column": "customer_key"
       },
@@ -19,7 +19,7 @@
       "type": "expect_column_values_to_be_unique"
     },
     {
-      "id": "89c3538f-fa76-48a0-826c-9d714c268400",
+      "id": "b8f2a1c2-7381-4593-84ee-62b157525a54",
       "kwargs": {
         "column": "identifiant_client"
       },
@@ -28,7 +28,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "cd9b051a-8bfe-4a53-9a27-823a931e7e9e",
+      "id": "fcb5ed77-9c14-4f15-a5ef-db5972470657",
       "kwargs": {
         "column": "identifiant_client"
       },

@@ -10,7 +10,7 @@ import great_expectations as gx
 # 1. Charger le contexte GX
 context = gx.get_context()
 
-# 2. Récupérer le Data Source PostgreSQL existant
+# 2. Récupérer la Data Source PostgreSQL existant
 data_source = context.data_sources.get("postgres_etl_dw")
 
 # 3. Définir les tables dbt à contrôler

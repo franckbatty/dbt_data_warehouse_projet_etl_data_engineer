@@ -39,7 +39,7 @@ fact_orders_suite.add_expectation(
     )
 )
 
-# 5. Vérifier que customer_key ne contient aucune valeur nulle
+# 5. Vérifier que customer_key ne contient aucune valeur nulle c'est à dire pas de NA
 fact_orders_suite.add_expectation(
     gx.expectations.ExpectColumnValuesToNotBeNull(
         column="customer_key"
@@ -234,7 +234,7 @@ print(f"Nombre de règles : {len(dim_date_suite.expectations)}")
 data_source = context.data_sources.get("postgres_etl_dw")
 
 
-# 33. Récupérer les Batch Definitions
+# 33. Récupérer les Batch Definitions (Verifier comment les asset ont été recupérés pas GX)  
 fact_orders_batch = (
     data_source.get_asset("fact_orders_asset")
     .get_batch_definition("fact_orders_whole_table")
@@ -257,7 +257,7 @@ dim_customers_suite = context.suites.get("dim_customers_suite")
 dim_date_suite = context.suites.get("dim_date_suite")
 
 
-# 35. Créer la Validation Definition de fact_orders
+# 35. Créer la Validation Definition de fact_orders (Associe un ensemble de données à une suite de règles à appliquer.)
 fact_orders_validation = gx.ValidationDefinition(
     name="fact_orders_validation",
     data=fact_orders_batch,

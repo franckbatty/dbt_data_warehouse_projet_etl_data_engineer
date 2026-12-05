@@ -1,7 +1,7 @@
 {
   "expectations": [
     {
-      "id": "cc5a89fd-46f3-4b93-822c-170f0dff511a",
+      "id": "67dc36f7-726e-4150-940f-691f3242510f",
       "kwargs": {
         "column": "date_key"
       },
@@ -10,7 +10,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "f824a707-1740-40fc-bdda-023f8510a0bf",
+      "id": "6be17c43-2379-4495-b1e8-4cdec9cbb871",
       "kwargs": {
         "column": "date_key"
       },
@@ -19,7 +19,7 @@
       "type": "expect_column_values_to_be_unique"
     },
     {
-      "id": "e05731da-45ca-47b8-a002-9039ba5d2688",
+      "id": "78035b00-4457-4715-a88a-26509c04a1eb",
       "kwargs": {
         "column": "date_day"
       },
@@ -28,7 +28,7 @@
       "type": "expect_column_values_to_not_be_null"
     },
     {
-      "id": "c7587f3d-7a24-44b2-baf4-a7d8fb37ecf7",
+      "id": "fe01cb71-8fdc-4c8d-a177-84ebf56a1719",
       "kwargs": {
         "column": "date_day"
       },
@@ -37,7 +37,7 @@
       "type": "expect_column_values_to_be_unique"
     },
     {
-      "id": "77515eed-8db7-4054-a44d-a33dbbf516b6",
+      "id": "c434d1f2-491e-4ab2-8d87-fe8092c36406",
       "kwargs": {
         "column": "day_of_week",
         "max_value": 7.0,
@@ -48,7 +48,7 @@
       "type": "expect_column_values_to_be_between"
     },
     {
-      "id": "66a1f478-6312-434b-a9f4-69a52e386756",
+      "id": "1c163370-5b77-4c39-87e0-1c7268849df5",
       "kwargs": {
         "column": "month_of_year",
         "max_value": 12.0,
@@ -59,7 +59,7 @@
       "type": "expect_column_values_to_be_between"
     },
     {
-      "id": "ee53077a-3834-49a1-b298-5883217e4525",
+      "id": "32e6d221-b5a8-4a2f-8624-58b0a1cf89b9",
       "kwargs": {
         "column": "quarter_of_year",
         "max_value": 4.0,
