@@ -1,0 +1,990 @@
+{
+  "expectations": [
+    {
+      "id": "a3ddf71f-77bf-4b10-888e-75920a13e169",
+      "kwargs": {
+        "column": "date_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "7f7ef95e-9943-436a-a78f-6cf845fb35da",
+      "kwargs": {
+        "column": "date_key",
+        "min_value": 20250701.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "b0722337-bdb9-4c90-8592-c562945b3841",
+      "kwargs": {
+        "column": "date_key",
+        "max_value": 20250720.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "25c2eb2d-0612-4b64-a066-a67cbf4d2576",
+      "kwargs": {
+        "column": "date_day"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "69f9608d-a072-4eb2-a36a-1c45e5819284",
+      "kwargs": {
+        "column": "date_day",
+        "value_set": [
+          "2025-07-01",
+          "2025-07-02",
+          "2025-07-03",
+          "2025-07-04",
+          "2025-07-05",
+          "2025-07-06",
+          "2025-07-07",
+          "2025-07-08",
+          "2025-07-09",
+          "2025-07-10",
+          "2025-07-11",
+          "2025-07-12",
+          "2025-07-13",
+          "2025-07-14",
+          "2025-07-15",
+          "2025-07-16",
+          "2025-07-17",
+          "2025-07-18",
+          "2025-07-19",
+          "2025-07-20"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "bc2232f0-d162-4e66-b756-8aa147127b0c",
+      "kwargs": {
+        "column": "prior_date_day"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "896e462a-43ae-4494-9b56-cd00cc607a87",
+      "kwargs": {
+        "column": "prior_date_day",
+        "value_set": [
+          "2025-06-30",
+          "2025-07-01",
+          "2025-07-02",
+          "2025-07-03",
+          "2025-07-04",
+          "2025-07-05",
+          "2025-07-06",
+          "2025-07-07",
+          "2025-07-08",
+          "2025-07-09",
+          "2025-07-10",
+          "2025-07-11",
+          "2025-07-12",
+          "2025-07-13",
+          "2025-07-14",
+          "2025-07-15",
+          "2025-07-16",
+          "2025-07-17",
+          "2025-07-18",
+          "2025-07-19"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "0ed35e97-e293-4e7a-a94b-232c38e0b399",
+      "kwargs": {
+        "column": "next_date_day"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "e8403e69-1d59-4399-9b0f-3d1bfa21e49a",
+      "kwargs": {
+        "column": "next_date_day",
+        "value_set": [
+          "2025-07-02",
+          "2025-07-03",
+          "2025-07-04",
+          "2025-07-05",
+          "2025-07-06",
+          "2025-07-07",
+          "2025-07-08",
+          "2025-07-09",
+          "2025-07-10",
+          "2025-07-11",
+          "2025-07-12",
+          "2025-07-13",
+          "2025-07-14",
+          "2025-07-15",
+          "2025-07-16",
+          "2025-07-17",
+          "2025-07-18",
+          "2025-07-19",
+          "2025-07-20",
+          "2025-07-21"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "6be3f87f-ff02-4482-836e-b033cbb563af",
+      "kwargs": {
+        "column": "prior_year_date_day"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "a218bab9-c859-485f-955b-c523ae56e7a0",
+      "kwargs": {
+        "column": "prior_year_date_day",
+        "value_set": [
+          "2024-07-01",
+          "2024-07-02",
+          "2024-07-03",
+          "2024-07-04",
+          "2024-07-05",
+          "2024-07-06",
+          "2024-07-07",
+          "2024-07-08",
+          "2024-07-09",
+          "2024-07-10",
+          "2024-07-11",
+          "2024-07-12",
+          "2024-07-13",
+          "2024-07-14",
+          "2024-07-15",
+          "2024-07-16",
+          "2024-07-17",
+          "2024-07-18",
+          "2024-07-19",
+          "2024-07-20"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "d13f6ace-d1d4-48ed-a47b-926591e1f63c",
+      "kwargs": {
+        "column": "prior_year_over_year_date_day"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "505994cb-2364-4543-a03e-49c204be9f6c",
+      "kwargs": {
+        "column": "prior_year_over_year_date_day",
+        "value_set": [
+          "2024-07-02",
+          "2024-07-03",
+          "2024-07-04",
+          "2024-07-05",
+          "2024-07-06",
+          "2024-07-07",
+          "2024-07-08",
+          "2024-07-09",
+          "2024-07-10",
+          "2024-07-11",
+          "2024-07-12",
+          "2024-07-13",
+          "2024-07-14",
+          "2024-07-15",
+          "2024-07-16",
+          "2024-07-17",
+          "2024-07-18",
+          "2024-07-19",
+          "2024-07-20",
+          "2024-07-21"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "276cdf73-2adc-4e54-8044-642efdb6bbe9",
+      "kwargs": {
+        "column": "day_of_week"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "8e7c3cf5-fda3-4907-8bc6-948a8de14086",
+      "kwargs": {
+        "column": "day_of_week",
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "2adea265-2648-444d-ba58-c3d74357ec69",
+      "kwargs": {
+        "column": "day_of_week",
+        "max_value": 7.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "60afff7a-c086-4523-8d06-007b36f5c1c3",
+      "kwargs": {
+        "column": "day_of_week_name"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "ee466bd3-8b9d-480c-a1ee-0639f414836f",
+      "kwargs": {
+        "column": "day_of_week_name",
+        "value_set": [
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday",
+          "Monday"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "3f40aee6-88ad-49c2-bcb4-ea1849e811d7",
+      "kwargs": {
+        "column": "day_of_week_name_short"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "95ba2ce4-135c-4365-80d8-f12362f552e6",
+      "kwargs": {
+        "column": "day_of_week_name_short",
+        "value_set": [
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun",
+          "Mon"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "6077f128-d609-4e4e-906d-a2bb5c2a22cb",
+      "kwargs": {
+        "column": "day_of_month"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "ec62cd3f-0920-4510-9692-b99a9a50121e",
+      "kwargs": {
+        "column": "day_of_month",
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "413c91cd-1d0e-4f45-a965-cdeceec50ba5",
+      "kwargs": {
+        "column": "day_of_month",
+        "max_value": 20.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "f8a09a8e-a931-49b5-8da4-b9308b6e9cc4",
+      "kwargs": {
+        "column": "day_of_year"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "1386401d-d782-4a22-8327-e959509f4a88",
+      "kwargs": {
+        "column": "day_of_year",
+        "min_value": 182.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "46601da9-4dea-40f8-86be-b0eebe575d2f",
+      "kwargs": {
+        "column": "day_of_year",
+        "max_value": 201.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "9534fb91-f896-4dc4-903a-9dfe5ced8324",
+      "kwargs": {
+        "column": "week_start_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "d46dd1a6-c94c-40ff-94b0-0ec9c68f7e09",
+      "kwargs": {
+        "column": "week_start_date",
+        "value_set": [
+          "2025-06-29",
+          "2025-07-06",
+          "2025-07-13",
+          "2025-07-20"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "623adb24-717a-4a23-b2a6-8e44a5b90810",
+      "kwargs": {
+        "column": "week_end_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "94d47638-dde3-4198-be67-9495ea8edbbf",
+      "kwargs": {
+        "column": "week_end_date",
+        "value_set": [
+          "2025-07-05",
+          "2025-07-12",
+          "2025-07-19",
+          "2025-07-26"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "45cbfe26-86b3-4589-b21d-f04833d2b92c",
+      "kwargs": {
+        "column": "prior_year_week_start_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "1f9f411c-2455-43a5-aae6-dae2aa60b3f4",
+      "kwargs": {
+        "column": "prior_year_week_start_date",
+        "value_set": [
+          "2024-06-30",
+          "2024-07-07",
+          "2024-07-14",
+          "2024-07-21"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "0de61b2d-162a-4341-b0ad-fc06e5e57797",
+      "kwargs": {
+        "column": "prior_year_week_end_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "b7aaa8c5-dce4-483e-96aa-f08f58a3c6e9",
+      "kwargs": {
+        "column": "prior_year_week_end_date",
+        "value_set": [
+          "2024-07-06",
+          "2024-07-13",
+          "2024-07-20",
+          "2024-07-27"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "018f0e30-f715-40fe-b4d5-da07e3f02018",
+      "kwargs": {
+        "column": "week_of_year"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "943ed5cf-aa0a-4047-b255-d122ee54b29b",
+      "kwargs": {
+        "column": "week_of_year",
+        "min_value": 26.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "97f2b7dc-ad12-4931-927c-50532bedb18a",
+      "kwargs": {
+        "column": "week_of_year",
+        "max_value": 29.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "eba7fcd5-fc45-4777-8ab9-0773aefacbb2",
+      "kwargs": {
+        "column": "iso_week_start_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "176c333f-ed0f-46d7-b543-12662060d69c",
+      "kwargs": {
+        "column": "iso_week_start_date",
+        "value_set": [
+          "2025-06-30",
+          "2025-07-07",
+          "2025-07-14"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "0a521988-b3ea-4e70-a47b-2f8cf0b746a5",
+      "kwargs": {
+        "column": "iso_week_end_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "49eff6b0-fead-4b02-bb88-2f7de60d2c3a",
+      "kwargs": {
+        "column": "iso_week_end_date",
+        "value_set": [
+          "2025-07-06",
+          "2025-07-13",
+          "2025-07-20"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "c7120c48-a802-4580-a0cf-2605987824be",
+      "kwargs": {
+        "column": "prior_year_iso_week_start_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "82ea6f77-cd34-40ec-bdc9-324f4db99123",
+      "kwargs": {
+        "column": "prior_year_iso_week_start_date",
+        "value_set": [
+          "2024-07-01",
+          "2024-07-08",
+          "2024-07-15"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "e89d335b-f37f-4b3a-bee1-5115f4de81e9",
+      "kwargs": {
+        "column": "prior_year_iso_week_end_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "b6a62b7e-6960-4fac-8db3-d0f58883f525",
+      "kwargs": {
+        "column": "prior_year_iso_week_end_date",
+        "value_set": [
+          "2024-07-07",
+          "2024-07-14",
+          "2024-07-21"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "4d89b7ff-6f29-48d6-bd9b-854710952f36",
+      "kwargs": {
+        "column": "iso_week_of_year"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "11e3a019-52c9-4547-8919-8a7ec521d871",
+      "kwargs": {
+        "column": "iso_week_of_year",
+        "min_value": 27.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "7d7cc86d-c31f-4b2e-9262-51390092c9be",
+      "kwargs": {
+        "column": "iso_week_of_year",
+        "max_value": 29.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "14f54df5-928d-4c84-a7af-1a80d4623f4f",
+      "kwargs": {
+        "column": "prior_year_week_of_year"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "6df2ecc1-163c-4c1b-b8d7-9cbd707b0be8",
+      "kwargs": {
+        "column": "prior_year_week_of_year",
+        "min_value": 27.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "1880d053-ddb6-41fc-80e9-89df9c9e6b3a",
+      "kwargs": {
+        "column": "prior_year_week_of_year",
+        "max_value": 29.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "d0e2d351-1a4b-4939-89c5-9b77fcc9b243",
+      "kwargs": {
+        "column": "prior_year_iso_week_of_year"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "4a58eea7-d6df-4a83-95e5-dbf469252e81",
+      "kwargs": {
+        "column": "prior_year_iso_week_of_year",
+        "min_value": 27.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "da13dcc4-0124-4e86-82cd-8a7a3a0a24c3",
+      "kwargs": {
+        "column": "prior_year_iso_week_of_year",
+        "max_value": 29.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "3a07b34b-4388-4526-805a-0d94ca059956",
+      "kwargs": {
+        "column": "month_of_year"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "82291c07-47b2-4f69-b7a4-3e49d020017f",
+      "kwargs": {
+        "column": "month_of_year",
+        "min_value": 7.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "88532694-b6a7-4436-a025-aebaada5090b",
+      "kwargs": {
+        "column": "month_of_year",
+        "max_value": 7.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "fd342ba1-47b8-43e0-b971-1c15dc5b25c3",
+      "kwargs": {
+        "column": "month_name"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "597a4f5e-0793-4fd7-978d-af036d9ccd13",
+      "kwargs": {
+        "column": "month_name",
+        "value_set": [
+          "July"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "af851b12-1fe7-4489-afe3-8339d48500cd",
+      "kwargs": {
+        "column": "month_name_short"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "3d17bcc7-1a8d-4a41-bb01-97595b7aaa18",
+      "kwargs": {
+        "column": "month_name_short",
+        "value_set": [
+          "Jul"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "0c63ba32-41dd-45a6-b298-9a505eaaf519",
+      "kwargs": {
+        "column": "month_start_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "51ccd968-04d3-4680-b1c7-64f00bd253fb",
+      "kwargs": {
+        "column": "month_start_date",
+        "value_set": [
+          "2025-07-01"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "ad283300-a9b8-4f91-9fe4-52f1f61e726c",
+      "kwargs": {
+        "column": "month_end_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "38fb19cc-e45a-4486-a128-ec4cbd4309cf",
+      "kwargs": {
+        "column": "month_end_date",
+        "value_set": [
+          "2025-07-31"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "cfb43d73-b133-4f14-8dcb-01102d776697",
+      "kwargs": {
+        "column": "prior_year_month_start_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "9191ab79-f6c0-402f-b858-110793061682",
+      "kwargs": {
+        "column": "prior_year_month_start_date",
+        "value_set": [
+          "2024-07-01"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "047aef84-d7ff-461d-bdcb-0028ad214fc0",
+      "kwargs": {
+        "column": "prior_year_month_end_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "712501ba-3b01-42a4-8c55-28535c2496ca",
+      "kwargs": {
+        "column": "prior_year_month_end_date",
+        "value_set": [
+          "2024-07-31"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "4255cb63-875f-4026-877b-4ef07e162b67",
+      "kwargs": {
+        "column": "quarter_of_year"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "6e1a8d52-23d3-47c9-a687-d13b2792c1d3",
+      "kwargs": {
+        "column": "quarter_of_year",
+        "min_value": 3.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "34376bc0-fd65-4955-81d1-7c95b08755a9",
+      "kwargs": {
+        "column": "quarter_of_year",
+        "max_value": 3.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "e0bb409d-8135-437b-a65b-ab8fdf298d34",
+      "kwargs": {
+        "column": "quarter_start_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "a3581817-de7c-4e4f-b0ae-43ed3091e459",
+      "kwargs": {
+        "column": "quarter_start_date",
+        "value_set": [
+          "2025-07-01"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "ad0f2a71-a859-468d-865d-6fbb3d1dbc13",
+      "kwargs": {
+        "column": "quarter_end_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "26f76f9a-9851-4b16-b7bf-ce805446b3d7",
+      "kwargs": {
+        "column": "quarter_end_date",
+        "value_set": [
+          "2025-09-30"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "f772974f-3446-4a34-a3dd-fa05e8e8a65e",
+      "kwargs": {
+        "column": "year_number"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "de0bef39-845e-4a16-b54a-843bb95cfa71",
+      "kwargs": {
+        "column": "year_number",
+        "min_value": 2025.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "59025af2-c7ee-4d11-87a2-2c114464aaa1",
+      "kwargs": {
+        "column": "year_number",
+        "max_value": 2025.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "8dcff1fa-84fc-4f66-906d-4cc1346cf0b6",
+      "kwargs": {
+        "column": "year_start_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "fafb284e-75bb-4e30-a577-c3b822775990",
+      "kwargs": {
+        "column": "year_start_date",
+        "value_set": [
+          "2025-01-01"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "2bc82316-4137-4fe1-8eb6-977c775eda9c",
+      "kwargs": {
+        "column": "year_end_date"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "92fb8d58-2522-44d7-ba17-9c0845500001",
+      "kwargs": {
+        "column": "year_end_date",
+        "value_set": [
+          "2025-12-31"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "a668821e-4465-4aa1-93ae-67175d246667",
+      "kwargs": {
+        "column": "date_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    }
+  ],
+  "id": "8c17b4ce-58fe-4791-981f-9fc3b5af38b0",
+  "meta": {
+    "great_expectations_version": "1.25.0"
+  },
+  "name": "dim_date_auto_profile_suite",
+  "notes": null
+}

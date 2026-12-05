@@ -1,0 +1,352 @@
+{
+  "expectations": [
+    {
+      "id": "726cb5bc-f94e-4fc4-8f54-f79543352293",
+      "kwargs": {
+        "column": "order_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "29f70660-dece-447f-bc68-3800f263b925",
+      "kwargs": {
+        "column": "order_key",
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "acb912aa-b611-4669-96a8-dbccf7ee6c02",
+      "kwargs": {
+        "column": "order_key",
+        "max_value": 14.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "1da12584-5017-40bd-9597-34e1daf2ec23",
+      "kwargs": {
+        "column": "customer_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "f845b5da-6d30-4c35-8006-cd509cff971d",
+      "kwargs": {
+        "column": "customer_key",
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "a2e128dc-cba2-41b8-b028-af58c178fc72",
+      "kwargs": {
+        "column": "customer_key",
+        "max_value": 8.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "201f4cee-6e7c-4645-8d19-5fe100004640",
+      "kwargs": {
+        "column": "date_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "a1726372-5162-48b4-a881-211e832a0d0e",
+      "kwargs": {
+        "column": "date_key",
+        "min_value": 20250701.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "767086cf-0832-4d98-aaeb-ea6292aa1d8d",
+      "kwargs": {
+        "column": "date_key",
+        "max_value": 20250720.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "69461d70-e6f9-409a-a7dd-d838b87855c4",
+      "kwargs": {
+        "column": "identifiant_commande"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "e4309d33-0b99-4261-be31-99c7d77cb1da",
+      "kwargs": {
+        "column": "identifiant_commande",
+        "min_value": 1001.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "b869996e-4008-4570-9e83-cfcb9577599b",
+      "kwargs": {
+        "column": "identifiant_commande",
+        "max_value": 1014.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "1a49078b-1094-4f14-9923-34ceabab05ae",
+      "kwargs": {
+        "column": "identifiant_client"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "cadb31fe-bcb2-494d-a0af-42529e7a4cc2",
+      "kwargs": {
+        "column": "identifiant_client",
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "fdb49764-e856-4a95-8813-f23e1c26a38c",
+      "kwargs": {
+        "column": "identifiant_client",
+        "max_value": 8.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "e1c2c144-3398-4581-93b3-8d8f57f9b86d",
+      "kwargs": {
+        "column": "date_commande"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "b205cb5d-56fe-46a6-a4f6-14b588e24190",
+      "kwargs": {
+        "column": "date_commande",
+        "value_set": [
+          "2025-07-01",
+          "2025-07-02",
+          "2025-07-05",
+          "2025-07-06",
+          "2025-07-08",
+          "2025-07-09",
+          "2025-07-10",
+          "2025-07-12",
+          "2025-07-13",
+          "2025-07-15",
+          "2025-07-18",
+          "2025-07-19",
+          "2025-07-20"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "28fd8bda-7569-4afa-9cac-004931612dc8",
+      "kwargs": {
+        "column": "produit"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "cafc44f5-d744-4538-a821-ea7e6b53445d",
+      "kwargs": {
+        "column": "produit",
+        "value_set": [
+          "Laptop",
+          "Mouse",
+          "Keyboard",
+          "Monitor",
+          "USB cable",
+          "Headphones",
+          "Webcam"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "c72a7ba4-f5a4-4caf-a7b1-e00613a57abc",
+      "kwargs": {
+        "column": "quantite"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "710a04d2-b894-44b9-9da9-d431d2031d4f",
+      "kwargs": {
+        "column": "quantite",
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "ecf0ee31-3c69-4529-b357-3c8767eb1fe6",
+      "kwargs": {
+        "column": "quantite",
+        "max_value": 5.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "fd668908-692d-4387-b75f-04378a72a81f",
+      "kwargs": {
+        "column": "prix_unitaire"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "f4cf26b0-d826-4d5e-a59c-196dccb8fa40",
+      "kwargs": {
+        "column": "prix_unitaire",
+        "min_value": 2500.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "b49021f7-de5e-4444-97e0-274e04b2ecb1",
+      "kwargs": {
+        "column": "prix_unitaire",
+        "max_value": 450000.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "0a34e0b8-4627-4e88-8839-cdbfde3b53c8",
+      "kwargs": {
+        "column": "statut"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "474c661e-f200-4b49-8ae0-362361568ddf",
+      "kwargs": {
+        "column": "statut",
+        "value_set": [
+          "completed",
+          "pending",
+          "cancelled"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "2e421810-b1f2-4c01-a48f-392aa42e6e41",
+      "kwargs": {
+        "column": "created_at"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "a614ddd6-a602-468c-b3fa-c42c248205d1",
+      "kwargs": {
+        "column": "updated_at"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "b8e3bd35-9722-4a71-9ede-87d490d299cc",
+      "kwargs": {
+        "column": "montant_commande"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "21921f55-28ea-4a19-b846-936f9cea5629",
+      "kwargs": {
+        "column": "montant_commande",
+        "min_value": 7500.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "5b2c3c87-4dc1-4876-8919-b8d27e32c675",
+      "kwargs": {
+        "column": "montant_commande",
+        "max_value": 450000.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "7b60bcdb-b205-4120-8d17-bf4a714afed4",
+      "kwargs": {
+        "column": "order_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    }
+  ],
+  "id": "9af52054-d294-4cd8-a885-56e3aa5992e5",
+  "meta": {
+    "great_expectations_version": "1.25.0"
+  },
+  "name": "fact_orders_auto_profile_suite",
+  "notes": null
+}

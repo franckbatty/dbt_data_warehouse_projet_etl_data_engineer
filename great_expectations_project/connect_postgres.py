@@ -1,3 +1,9 @@
+# ============================================================
+# CONNEXION À POSTGRESQL
+# Projet : Data Warehouse
+# Rôle : Configuration et vérification de la connexion
+#        à la base de données PostgreSQL.
+# ============================================================
 
 import great_expectations as gx
 
@@ -14,7 +20,7 @@ tables = {
     "fact_orders_asset": "fact_orders"
 }
 
-# 4. Créer les Data Assets
+# 4. Créer les Data Assets (Représente un ensemble de données dans une source. Par exemple, une table )
 existing_assets = data_source.get_asset_names()
 
 for asset_name, table_name in tables.items():

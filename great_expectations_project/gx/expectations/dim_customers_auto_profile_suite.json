@@ -1,0 +1,232 @@
+{
+  "expectations": [
+    {
+      "id": "b0fa767c-41b5-43b6-a0e2-2ae675adba28",
+      "kwargs": {
+        "column": "customer_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "021b5a40-d1d2-48a0-86b6-84fc52e9256c",
+      "kwargs": {
+        "column": "customer_key",
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "bc9b8fa8-e518-411a-b9e2-d80e47ff63e1",
+      "kwargs": {
+        "column": "customer_key",
+        "max_value": 8.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "085284de-b649-4430-b9d6-217824a8311a",
+      "kwargs": {
+        "column": "identifiant_client"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "9f942ce5-b7b0-47fd-aef2-14025bd36838",
+      "kwargs": {
+        "column": "identifiant_client",
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_min_to_be_between"
+    },
+    {
+      "id": "4cee904b-f12c-4d81-8109-55befe267c7a",
+      "kwargs": {
+        "column": "identifiant_client",
+        "max_value": 8.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "4ff08c9c-6fb8-414b-8c08-e84db0c4195e",
+      "kwargs": {
+        "column": "prenom"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "d9be6a02-f293-49da-a6e7-d128fddbe9a1",
+      "kwargs": {
+        "column": "prenom",
+        "value_set": [
+          "Amina",
+          "Jean",
+          "Chantal",
+          "Patrick",
+          "Sarah",
+          "Alain",
+          "Merveille",
+          "David"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "660ed2a4-6008-4ec5-8e07-229badd28907",
+      "kwargs": {
+        "column": "nom"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "cc0fb6f1-1273-49bd-9764-c91a93efce3e",
+      "kwargs": {
+        "column": "nom",
+        "value_set": [
+          "Mabiala",
+          "Okemba",
+          "Ngoma",
+          "Bokilo",
+          "Mouanda",
+          "Tchicaya",
+          "Loufoua",
+          "Bissiki"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "1d178ff6-4df3-4c67-ab64-f01701d14823",
+      "kwargs": {
+        "column": "email"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "55cc03d6-1ec6-4883-b71d-c8ca4466556e",
+      "kwargs": {
+        "column": "email",
+        "value_set": [
+          "amina.mabiala@example.com",
+          "jean.okemba@example.com",
+          "chantal.ngoma@example.com",
+          "patrick.bokilo@example.com",
+          "sarah.mouanda@example.com",
+          "alain.tchicaya@example.com",
+          "merveille.loufoua@example.com",
+          "david.bissiki@example.com"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "39f37225-fde4-45b1-b83f-2768f0af8087",
+      "kwargs": {
+        "column": "ville"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "77c574ed-f357-4386-a133-ce81aa8f9207",
+      "kwargs": {
+        "column": "ville",
+        "value_set": [
+          "Brazzaville",
+          "Pointe-Noire",
+          "Dolisie",
+          "Nkayi",
+          "Ouesso"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "7f07f366-c0ee-4b3e-86b2-4b966d22ffe8",
+      "kwargs": {
+        "column": "date_inscription"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "3c951d22-7537-495a-b772-7388274a18a0",
+      "kwargs": {
+        "column": "date_inscription",
+        "value_set": [
+          "2025-01-10",
+          "2025-02-14",
+          "2025-03-01",
+          "2025-03-20",
+          "2025-04-08",
+          "2025-05-12",
+          "2025-06-02",
+          "2025-06-19"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_be_in_set"
+    },
+    {
+      "id": "44cec412-fb98-47fa-a39a-a3582dc40dcf",
+      "kwargs": {
+        "column": "created_at"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "fa5f58be-246e-4cea-84ae-4a8ebe9b5ff7",
+      "kwargs": {
+        "column": "updated_at"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "ee1d2ecb-7c81-4bff-984f-11ba0f6e1c78",
+      "kwargs": {
+        "column": "customer_key"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    }
+  ],
+  "id": "9d8d820f-5c4a-462c-8367-0c5e7dc85241",
+  "meta": {
+    "great_expectations_version": "1.25.0"
+  },
+  "name": "dim_customers_auto_profile_suite",
+  "notes": null
+}

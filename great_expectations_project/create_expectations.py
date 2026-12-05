@@ -1,3 +1,13 @@
+# ============================================================
+# GREAT EXPECTATIONS : CRÉATION DES RÈGLES DE QUALITÉ
+# Projet : Data Warehouse PostgreSQL
+# Version : Great Expectations 1.25.0
+# Rôle :
+#   - Création des Expectation Suites.
+#   - Définition des règles de qualité des données.
+#   - Création des Validation Definitions.
+#   - Enregistrement des configurations dans GX.
+# ============================================================
 
 import great_expectations as gx
 

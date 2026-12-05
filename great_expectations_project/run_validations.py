@@ -1,4 +1,13 @@
-
+# ============================================================
+# GREAT EXPECTATIONS : CONFIGURATION DES DATA ASSETS
+# Projet : Data Warehouse PostgreSQL
+# Version : Great Expectations 1.25.0
+# Rôle :
+#   - Récupération de la datasource PostgreSQL.
+#   - Création des Data Assets si nécessaire.
+#   - Vérification des Data Assets existants.
+#   - Enregistrement des tables du Data Warehouse.
+# ============================================================
 import great_expectations as gx
 
 # 1. Fonction pour afficher un résumé des résultats
